@@ -1,10 +1,10 @@
-Welcome to the EasyNetQ wiki
+﻿Welcome to the EasyNetQ wiki
 
 **[[EasyNetQ Documentation|Introduction]]** (English)
 
 **[EasyNetQ Documentation](https://github.com/zanfranceschi/EasyNetQ.Docs.Portuguese/wiki)** (Portuguese)
 
-**[[EasyNetQ Documentation|ru-Introduction]]** (Russian)
+**[[EasyNetQ Documentation|Введение]]** (Russian)
 
 ***
 
